@@ -1,0 +1,151 @@
+id,split,family,message,item,quantity,unit,color,intent
+21,train_synth,F05,50 gaz reyon ka kitna lagega,rayon,50,yard,,price_check
+22,train_synth,F05,25 yard chiffon ka kitna lagega,chiffon,25,yard,,price_check
+23,train_synth,F05,bhai 5 yard rayon ka kitna lagega,rayon,5,yard,,price_check
+24,train_synth,F05,sir 25 than denm ka kitna lagega,denim,25,roll,,price_check
+25,train_synth,F05,150 pcs chiffon ka kitna lagega,chiffon,150,piece,,price_check
+26,train_synth,F06,ji agar 200 pcs lu to denim ka rate kam hoga?,denim,200,piece,,price_check
+27,train_synth,F06,agar 25 yard lu to poly coton ka rate kam hoga?,poly cotton,25,yard,,price_check
+28,train_synth,F06,bhai agar 10 yard lu to linin ka rate kam hoga?,linen,10,yard,,price_check
+29,train_synth,F06,agar 150 yard lu to polycotton ka rate kam hoga?,poly cotton,150,yard,,price_check
+30,train_synth,F06,hello agar 5 piece lu to coton ka rate kam hoga?,cotton,5,piece,,price_check
+31,train_synth,F07,lal silk ka bhav batao,silk,,,red,price_check
+32,train_synth,F07,bhai nila cottn ka bhav batao,cotton,,,blue,price_check
+33,train_synth,F07,sir blue slik ka bhav batao,silk,,,blue,price_check
+34,train_synth,F07,ji hara cottn ka bhav batao,cotton,,,green,price_check
+35,train_synth,F07,safed reyon ka bhav batao,rayon,,,white,price_check
+36,train_synth,F08,"rate bhejo poly coton ka, 1000 pcs lena hai",poly cotton,1000,piece,,price_check
+37,train_synth,F08,"ji rate bhejo linen ka, 10 kilo lena hai",linen,10,kg,,price_check
+38,train_synth,F08,"bhai rate bhejo cottn ka, 50 roll lena hai",cotton,50,roll,,price_check
+39,train_synth,F08,"rate bhejo silk ka, 1000 kg lena hai",silk,1000,kg,,price_check
+40,train_synth,F08,"rate bhejo linen ka, 50 piece lena hai",linen,50,piece,,price_check
+41,train_synth,F09,cottn kitne me doge,cotton,,,,price_check
+42,train_synth,F09,ji georgette kitne me doge,georgette,,,,price_check
+43,train_synth,F09,silkk kitne me doge,silk,,,,price_check
+44,train_synth,F09,reyon kitne me doge,rayon,,,,price_check
+45,train_synth,F09,rayon kitne me doge,rayon,,,,price_check
+46,train_synth,F10,50 gaz ke liye best price kya doge yellow georgette me,georgette,50,yard,yellow,price_check
+47,train_synth,F10,sir 200 yard ke liye best price kya doge laal shifon me,chiffon,200,yard,red,price_check
+48,train_synth,F10,10 kilo ke liye best price kya doge safed jorjet me,georgette,10,kg,white,price_check
+49,train_synth,F10,hello 50 meter ke liye best price kya doge nila denim me,denim,50,m,blue,price_check
+50,train_synth,F10,hello 150 kg ke liye best price kya doge peela denim me,denim,150,kg,yellow,price_check
+51,train_synth,F11,coton per roll kitne ka hai,cotton,,roll,,price_check
+52,train_synth,F11,denm per kilo kitne ka hai,denim,,kg,,price_check
+53,train_synth,F11,linin per yard kitne ka hai,linen,,yard,,price_check
+54,train_synth,F11,linin per roll kitne ka hai,linen,,roll,,price_check
+55,train_synth,F11,denim per piece kitne ka hai,denim,,piece,,price_check
+56,train_synth,F12,aaj peela wale slik ka daam kya hai ji,silk,,,yellow,price_check
+57,train_synth,F12,hello aaj yellow wale rayon ka daam kya hai ji,rayon,,,yellow,price_check
+58,train_synth,F12,aaj kaala wale poly cotton ka daam kya hai ji,poly cotton,,,black,price_check
+59,train_synth,F12,aaj red wale reyon ka daam kya hai ji,rayon,,,red,price_check
+60,train_synth,F12,aaj neela wale chiffon ka daam kya hai ji,chiffon,,,blue,price_check
+61,train_synth,F13,pls share rate kaala denm,denim,,,black,price_check
+62,train_synth,F13,pls share rate kaala shifon,chiffon,,,black,price_check
+63,train_synth,F13,pls share rate kala linen,linen,,,black,price_check
+64,train_synth,F13,pls share rate lal polycotton,poly cotton,,,red,price_check
+65,train_synth,F13,hello pls share rate kala poly coton,poly cotton,,,black,price_check
+66,train_synth,F14,price list chahiye jorjet ki,georgette,,,,price_check
+67,train_synth,F14,hello price list chahiye linen ki,linen,,,,price_check
+68,train_synth,F14,price list chahiye cottn ki,cotton,,,,price_check
+69,train_synth,F14,ji price list chahiye silkk ki,silk,,,,price_check
+70,train_synth,F14,bhai price list chahiye denm ki,denim,,,,price_check
+91,train_synth,F19,bhai 500 yard silk red wala bhej do,silk,500,yard,red,order
+92,train_synth,F19,bhai 25 mtr shifon safed wala bhej do,chiffon,25,m,white,order
+93,train_synth,F19,sir bhai 50 gaz poly coton yellow wala bhej do,poly cotton,50,yard,yellow,order
+94,train_synth,F19,bhai 10 gaz silk white wala bhej do,silk,10,yard,white,order
+95,train_synth,F19,bhai 200 meter linin kaala wala bhej do,linen,200,m,black,order
+96,train_synth,F20,stock me ho to kala chiffon pack kar do,chiffon,,,black,order
+97,train_synth,F20,stock me ho to nila linen pack kar do,linen,,,blue,order
+98,train_synth,F20,stock me ho to black silkk pack kar do,silk,,,black,order
+99,train_synth,F20,stock me ho to neela shifon pack kar do,chiffon,,,blue,order
+100,train_synth,F20,stock me ho to safed silkk pack kar do,silk,,,white,order
+101,train_synth,F21,"white wala 10 kilo rakh lena, denm ka",denim,10,kg,white,order
+102,train_synth,F21,"sir hara wala 1000 kg rakh lena, reyon ka",rayon,1000,kg,green,order
+103,train_synth,F21,"kaala wala 10 pcs rakh lena, linen ka",linen,10,piece,black,order
+104,train_synth,F21,"green wala 500 m rakh lena, linin ka",linen,500,m,green,order
+105,train_synth,F21,"kaala wala 20 meter rakh lena, polycotton ka",poly cotton,20,m,black,order
+106,train_synth,F22,urgent!! 200 pcs kala linen aaj hi chahiye,linen,200,piece,black,order
+107,train_synth,F22,urgent!! 150 kilo nila silkk aaj hi chahiye,silk,150,kg,blue,order
+108,train_synth,F22,urgent!! 1000 kilo yellow linin aaj hi chahiye,linen,1000,kg,yellow,order
+109,train_synth,F22,urgent!! 500 than safed denm aaj hi chahiye,denim,500,roll,white,order
+110,train_synth,F22,urgent!! 25 piece green reyon aaj hi chahiye,rayon,25,piece,green,order
+111,train_synth,F23,ek order hai 200 gaz black georgette ka,georgette,200,yard,black,order
+112,train_synth,F23,ek order hai 200 roll nila chiffon ka,chiffon,200,roll,blue,order
+113,train_synth,F23,ek order hai 50 piece nila silkk ka,silk,50,piece,blue,order
+114,train_synth,F23,ek order hai 150 roll peela denm ka,denim,150,roll,yellow,order
+115,train_synth,F23,ek order hai 25 kg peela rayon ka,rayon,25,kg,yellow,order
+116,train_synth,F24,black poly cotton bhijwa dena jaldi,poly cotton,,,black,order
+117,train_synth,F24,white linen bhijwa dena jaldi,linen,,,white,order
+118,train_synth,F24,laal slik bhijwa dena jaldi,silk,,,red,order
+119,train_synth,F24,laal silkk bhijwa dena jaldi,silk,,,red,order
+120,train_synth,F24,safed chiffon bhijwa dena jaldi,chiffon,,,white,order
+121,train_synth,F25,pichli baar jaisa linin 50 pcs aur bhejna,linen,50,piece,,order
+122,train_synth,F25,pichli baar jaisa shifon 150 gaz aur bhejna,chiffon,150,yard,,order
+123,train_synth,F25,pichli baar jaisa linen 50 pcs aur bhejna,linen,50,piece,,order
+124,train_synth,F25,pichli baar jaisa shifon 1000 yard aur bhejna,chiffon,1000,yard,,order
+125,train_synth,F25,pichli baar jaisa silkk 5 m aur bhejna,silk,5,m,,order
+126,train_synth,F26,ji slik ke 100 kg gaadi me daal do,silk,100,kg,,order
+127,train_synth,F26,linin ke 200 kilo gaadi me daal do,linen,200,kg,,order
+128,train_synth,F26,hello shifon ke 25 gaz gaadi me daal do,chiffon,25,yard,,order
+129,train_synth,F26,coton ke 10 than gaadi me daal do,cotton,10,roll,,order
+130,train_synth,F26,denim ke 200 gaz gaadi me daal do,denim,200,yard,,order
+131,train_synth,F27,"bhai order likho: reyon, peela, 200 m",rayon,200,m,yellow,order
+132,train_synth,F27,"order likho: linen, kaala, 10 m",linen,10,m,black,order
+133,train_synth,F27,"order likho: denim, peela, 150 roll",denim,150,roll,yellow,order
+134,train_synth,F27,"order likho: georgette, safed, 100 meter",georgette,100,m,white,order
+135,train_synth,F27,"bhai order likho: denm, blue, 500 kilo",denim,500,kg,blue,order
+136,train_synth,F28,sir chiffon blue 1000 gaz confirm hai,chiffon,1000,yard,blue,order
+137,train_synth,F28,rayon blue 25 than confirm hai,rayon,25,roll,blue,order
+138,train_synth,F28,bhai cottn safed 20 yard confirm hai,cotton,20,yard,white,order
+139,train_synth,F28,bhai slik neela 25 kg confirm hai,silk,25,kg,blue,order
+140,train_synth,F28,silk yellow 500 piece confirm hai,silk,500,piece,yellow,order
+151,train_synth,F31,"bhai transport wale ka number do, 5 kilo linen atka hai",linen,5,kg,,other
+152,train_synth,F31,"transport wale ka number do, 25 than polycotton atka hai",poly cotton,25,roll,,other
+153,train_synth,F31,"bhai transport wale ka number do, 1000 kg denim atka hai",denim,1000,kg,,other
+154,train_synth,F31,"bhai transport wale ka number do, 150 piece polycotton atka hai",poly cotton,150,piece,,other
+155,train_synth,F31,"transport wale ka number do, 50 mtr denm atka hai",denim,50,m,,other
+156,train_synth,F32,black rayon ka parcel abhi tak nahi aaya,rayon,,,black,other
+157,train_synth,F32,white silk ka parcel abhi tak nahi aaya,silk,,,white,other
+158,train_synth,F32,bhai red slik ka parcel abhi tak nahi aaya,silk,,,red,other
+159,train_synth,F32,nila jorjet ka parcel abhi tak nahi aaya,georgette,,,blue,other
+160,train_synth,F32,safed georgette ka parcel abhi tak nahi aaya,georgette,,,white,other
+161,train_synth,F33,shifon ka bill whatsapp kar dena,chiffon,,,,other
+162,train_synth,F33,jorjet ka bill whatsapp kar dena,georgette,,,,other
+163,train_synth,F33,slik ka bill whatsapp kar dena,silk,,,,other
+164,train_synth,F33,sir denim ka bill whatsapp kar dena,denim,,,,other
+165,train_synth,F33,poly coton ka bill whatsapp kar dena,poly cotton,,,,other
+166,train_synth,F34,bhai yellow denm me daag nikla hai,denim,,,yellow,other
+167,train_synth,F34,bhai white linin me daag nikla hai,linen,,,white,other
+168,train_synth,F34,bhai nila cotton me daag nikla hai,cotton,,,blue,other
+169,train_synth,F34,bhai kala georgette me daag nikla hai,georgette,,,black,other
+170,train_synth,F34,bhai green shifon me daag nikla hai,chiffon,,,green,other
+171,train_synth,F35,hara poly cotton wapas karna hai,poly cotton,,,green,other
+172,train_synth,F35,safed silkk wapas karna hai,silk,,,white,other
+173,train_synth,F35,sir yellow coton wapas karna hai,cotton,,,yellow,other
+174,train_synth,F35,bhai neela denm wapas karna hai,denim,,,blue,other
+175,train_synth,F35,green linen wapas karna hai,linen,,,green,other
+176,train_synth,F36,"sir apna godown ka address bhejo, cotton lene aana h",cotton,,,,other
+177,train_synth,F36,"apna godown ka address bhejo, slik lene aana h",silk,,,,other
+178,train_synth,F36,"apna godown ka address bhejo, silk lene aana h",silk,,,,other
+179,train_synth,F36,"apna godown ka address bhejo, coton lene aana h",cotton,,,,other
+180,train_synth,F36,"apna godown ka address bhejo, shifon lene aana h",chiffon,,,,other
+181,train_synth,F37,kal dukaan khuli hai kya? shifon dekhne aana tha,chiffon,,,,other
+182,train_synth,F37,kal dukaan khuli hai kya? silkk dekhne aana tha,silk,,,,other
+183,train_synth,F37,hello kal dukaan khuli hai kya? polycotton dekhne aana tha,poly cotton,,,,other
+184,train_synth,F37,kal dukaan khuli hai kya? poly cotton dekhne aana tha,poly cotton,,,,other
+185,train_synth,F37,kal dukaan khuli hai kya? denm dekhne aana tha,denim,,,,other
+186,train_synth,F38,payment kar diya hai 20 kilo poly cotton wale bill ka,poly cotton,20,kg,,other
+187,train_synth,F38,sir payment kar diya hai 200 yard shifon wale bill ka,chiffon,200,yard,,other
+188,train_synth,F38,bhai payment kar diya hai 500 than silkk wale bill ka,silk,500,roll,,other
+189,train_synth,F38,payment kar diya hai 1000 pcs coton wale bill ka,cotton,1000,piece,,other
+190,train_synth,F38,payment kar diya hai 5 than chiffon wale bill ka,chiffon,5,roll,,other
+191,train_synth,F39,"diwali ki shubhkamnaye, denim wale bhaiya",denim,,,,other
+192,train_synth,F39,"hello diwali ki shubhkamnaye, denim wale bhaiya",denim,,,,other
+193,train_synth,F39,"diwali ki shubhkamnaye, poly cotton wale bhaiya",poly cotton,,,,other
+194,train_synth,F39,"hello diwali ki shubhkamnaye, slik wale bhaiya",silk,,,,other
+195,train_synth,F39,"diwali ki shubhkamnaye, cotton wale bhaiya",cotton,,,,other
+196,train_synth,F40,"georgette ka sample mil gaya, thanks",georgette,,,,other
+197,train_synth,F40,"cotton ka sample mil gaya, thanks",cotton,,,,other
+198,train_synth,F40,"shifon ka sample mil gaya, thanks",chiffon,,,,other
+199,train_synth,F40,"linin ka sample mil gaya, thanks",linen,,,,other
+200,train_synth,F40,"denm ka sample mil gaya, thanks",denim,,,,other

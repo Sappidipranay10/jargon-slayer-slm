@@ -1,0 +1,21 @@
+id,split,family,message,item,quantity,unit,color,intent
+1,test,F01,bhaiya nila cottn 25 yard ka quotation do,cotton,25.0,yard,blue,price_check
+2,test,F01,bhaiya red jorjet 1000 pcs ka quotation do,georgette,1000.0,piece,red,price_check
+3,test,F01,bhaiya white denm 25 yard ka quotation do,denim,25.0,yard,white,price_check
+4,test,F01,bhaiya safed denim 50 roll ka quotation do,denim,50.0,roll,white,price_check
+5,test,F01,bhaiya nila jorjet 50 roll ka quotation do,georgette,50.0,roll,blue,price_check
+6,test,F02,cotton ka rate kya chal rha h,cotton,,,,price_check
+7,test,F02,shifon ka rate kya chal rha h,chiffon,,,,price_check
+8,test,F02,poly coton ka rate kya chal rha h,poly cotton,,,,price_check
+9,test,F02,linin ka rate kya chal rha h,linen,,,,price_check
+10,test,F02,hello denim ka rate kya chal rha h,denim,,,,price_check
+71,test,F15,bhai kal subah tak 200 gaz poly coton dispatch karo,poly cotton,200.0,yard,,order
+72,test,F15,kal subah tak 1000 mtr silk dispatch karo,silk,1000.0,m,,order
+73,test,F15,kal subah tak 10 gaz georgette dispatch karo,georgette,10.0,yard,,order
+74,test,F15,kal subah tak 100 mtr poly coton dispatch karo,poly cotton,100.0,m,,order
+75,test,F15,kal subah tak 200 piece denim dispatch karo,denim,200.0,piece,,order
+141,test,F29,150 pcs coton wala order cancel kar do,cotton,150.0,piece,,other
+142,test,F29,ji 100 m chiffon wala order cancel kar do,chiffon,100.0,m,,other
+143,test,F29,50 roll jorjet wala order cancel kar do,georgette,50.0,roll,,other
+144,test,F29,25 roll polycotton wala order cancel kar do,poly cotton,25.0,roll,,other
+145,test,F29,10 piece shifon wala order cancel kar do,chiffon,10.0,piece,,other

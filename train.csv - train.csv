@@ -1,0 +1,31 @@
+id,split,family,message,item,quantity,unit,color,intent
+11,train_hand,F03,"bhai 20pcs jorjet yellow chahiye kal tak, rate kya hai?",georgette,20,piece,yellow,price_check
+12,train_hand,F03,"bhai 150roll linin peela chahiye kal tak, rate kya hai?",linen,150,roll,yellow,price_check
+13,train_hand,F03,"bhai 10pcs silk green chahiye kal tak, rate kya hai?",silk,10,piece,green,price_check
+14,train_hand,F03,"bhai bhai 150mtr jorjet hara chahiye kal tak, rate kya hai?",georgette,150,m,green,price_check
+15,train_hand,F03,"sir bhai 50roll poly coton peela chahiye kal tak, rate kya hai?",cotton,50,roll,yellow,price_check
+16,train_hand,F04,sir chiffon nila colour me price?,,,,,
+17,train_hand,F04,sir linen yellow colour me price?,,,,,
+18,train_hand,F04,sir cotton green colour me price?,,,,,
+19,train_hand,F04,sir linen red colour me price?,,,,,
+20,train_hand,F04,hello sir poly coton hara colour me price?,,,,,
+76,train_hand,F16,mujhe chiffon chahiye 150 gaz,,,,,
+77,train_hand,F16,mujhe linin chahiye 10 yard,,,,,
+78,train_hand,F16,ji mujhe jorjet chahiye 200 meter,,,,,
+79,train_hand,F16,hello mujhe denim chahiye 50 roll,,,,,
+80,train_hand,F16,sir mujhe shifon chahiye 200 yard,,,,,
+81,train_hand,F17,sir pls send 50 gaz jorjet,,,,,
+82,train_hand,F17,sir sir pls send 50 pcs denm,,,,,
+83,train_hand,F17,ji sir pls send 20 than denim,,,,,
+84,train_hand,F17,sir sir pls send 25 kilo polycotton,,,,,
+85,train_hand,F17,sir pls send 500 m linin,,,,,
+86,train_hand,F18,1000meter neela shifon book karlo,,,,,
+87,train_hand,F18,200kilo blue silk book karlo,,,,,
+88,train_hand,F18,hello 1000yard red coton book karlo,,,,,
+89,train_hand,F18,200piece hara reyon book karlo,,,,,
+90,train_hand,F18,25meter green cottn book karlo,,,,,
+146,train_hand,F30,"good morning ji, red denim bahut accha tha",,,,,
+147,train_hand,F30,"good morning ji, lal denm bahut accha tha",,,,,
+148,train_hand,F30,"good morning ji, peela jorjet bahut accha tha",,,,,
+149,train_hand,F30,"ji good morning ji, laal rayon bahut accha tha",,,,,
+150,train_hand,F30,"ji good morning ji, kaala rayon bahut accha tha",,,,,
